@@ -5,7 +5,7 @@ import { pool } from "../db.js"
 
 router.get("/get-coaches", async(req, res) => {
     try {
-        const [rows] = await pool.query("SELECT id, first_name, last_name, email, phone_number FROM coach");
+        const [rows] = await pool.query("SELECT id, first_name, last_name, photo FROM coach");
         res.json({
             status: "Success ✅",
             result: rows

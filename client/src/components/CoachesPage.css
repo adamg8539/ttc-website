@@ -1,0 +1,93 @@
+.coaches-section {
+  animation: rise 420ms ease-out both;
+}
+
+.coaches-title {
+  margin: 0;
+  font-family: 'Space Grotesk', 'Arial Narrow', Arial, sans-serif;
+  font-size: clamp(1.8rem, 3.6vw, 2.8rem);
+  line-height: 1.08;
+}
+
+.coaches-state {
+  margin-top: 1.1rem;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+}
+
+.coaches-error {
+  margin-top: 1.1rem;
+  padding: 0.85rem 1rem;
+  border-radius: 0.8rem;
+  border: 1px solid #fecaca;
+  background: #fff1f2;
+  color: #9f1239;
+  font-weight: 600;
+}
+
+.coaches-grid {
+  margin-top: 1.4rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.coach-card {
+  background: var(--panel);
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  padding: 1.15rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.coach-photo-wrap {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.85rem;
+  overflow: hidden;
+  background: #e2e8f0;
+}
+
+.coach-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.coach-photo-placeholder {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  color: #64748b;
+  background: #f1f5f9;
+}
+
+.coach-card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-family: 'Space Grotesk', 'Arial Narrow', Arial, sans-serif;
+}
+
+.coach-description {
+  margin: 0;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
+.coach-book-btn {
+  margin-top: 0.35rem;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .coaches-grid {
+    grid-template-columns: 1fr;
+  }
+}
